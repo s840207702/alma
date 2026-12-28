@@ -7431,6 +7431,7 @@
             "queued_one": "Đang xếp hàng",
             "queued_other": "{{count}} trong hàng đợi",
             "sendQueuedNow": "Gửi ngay",
+            "queuedTaken": "Tác nhân đã nhận tin nhắn này nên không thể sửa nữa.",
             "sentWhileWorking": "Đã gửi khi đang làm việc",
             "quote": "Trích dẫn",
             "recap": "Tóm tắt",

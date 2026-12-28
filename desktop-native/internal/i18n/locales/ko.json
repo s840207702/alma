@@ -7514,6 +7514,7 @@
             "queued_one": "대기 중",
             "queued_other": "대기 중 {{count}}개",
             "sendQueuedNow": "지금 보내기",
+            "queuedTaken": "에이전트가 이미 이 메시지를 받아서 더 이상 수정할 수 없습니다.",
             "sentWhileWorking": "작업 중에 보냄",
             "quote": "인용",
             "recap": "요약",

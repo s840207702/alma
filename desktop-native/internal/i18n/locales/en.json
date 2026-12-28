@@ -7514,6 +7514,7 @@
             "queued_one": "Queued",
             "queued_other": "{{count}} queued",
             "sendQueuedNow": "Send now",
+            "queuedTaken": "The agent already has this message, so it can't be changed any more.",
             "sentWhileWorking": "Sent while working",
             "quote": "Quote",
             "recap": "Recap",

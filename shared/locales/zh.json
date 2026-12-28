@@ -7498,6 +7498,7 @@
             "unsupportedAgent": "请更新电脑上的 Alma，才能在这里阅读 {{name}} 的对话。在此之前请使用屏幕视图。",
             "queued_other": "{{count}} 条排队中",
             "sendQueuedNow": "立即发送",
+            "queuedTaken": "智能体已经收到这条消息，改不了了。",
             "sentWhileWorking": "在工作中发送",
             "quote": "引用",
             "recap": "回顾",

@@ -186,6 +186,8 @@ type Runtime struct {
 	agyCrons agyCronScreens
 	// agyQueue is the messages waiting in agy's panes (agy_queue.go).
 	agyQueue agyQueues
+	// queueTake: one at a time takes back a queue (queue_take.go).
+	queueTake sync.Mutex
 	// The screen streams open now, by pane (index.ts screenStreams), and
 	// the holds of terminal views that closed (parkedHolds). coreHold is
 	// herdr-core's client.hold (nil without herdr-core).

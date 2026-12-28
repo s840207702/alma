@@ -7368,6 +7368,7 @@
             "queued_one": "排隊中",
             "queued_other": "{{count}} 則排隊中",
             "sendQueuedNow": "立即傳送",
+            "queuedTaken": "智慧體已經收到這則訊息，無法再修改。",
             "sentWhileWorking": "在工作中傳送",
             "quote": "引用",
             "recap": "回顧",

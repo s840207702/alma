@@ -7449,6 +7449,7 @@
             "unsupportedAgent": "{{name}} のチャットをここで読むには、コンピュータの Alma をアップデートしてください。それまでは画面表示を使ってください。",
             "queued_other": "{{count}} 件待機中",
             "sendQueuedNow": "今すぐ送信",
+            "queuedTaken": "エージェントはすでにこのメッセージを受け取ったため、変更できません。",
             "sentWhileWorking": "作業中に送信",
             "quote": "引用",
             "recap": "振り返り",

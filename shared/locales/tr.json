@@ -7478,6 +7478,7 @@
       "queued_one": "Sıraya alındı",
       "queued_other": "{{count}} sıraya alındı",
       "sendQueuedNow": "Şimdi gönder",
+      "queuedTaken": "Ajan bu mesajı zaten aldı, artık değiştirilemez.",
       "sentWhileWorking": "Çalışırken gönderildi",
       "quote": "Alıntı",
       "recap": "Özet",
